@@ -56,7 +56,7 @@
 ## ⚙️ Установка
 
 ```bash
-git clone https://github.com/username/wifi-security-auditor.git
+git clone https://github.com/ilya0088/wifi-security-auditor.git
 cd wifi-security-auditor
 ```
 
